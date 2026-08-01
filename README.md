@@ -47,7 +47,7 @@ An Arduino project demonstrating how to control a **Servo Motor** using an **HC-
 
 Watch the hardware demonstration here:
 
-**▶️ [Demo Video](Project2-Demo.mp4)**
+**▶️ [Demo Video](Project2-Demo.MOV)**
 
 ---
 
